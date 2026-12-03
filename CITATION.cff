@@ -5,7 +5,6 @@ message: "If you use this software, please cite it as below."
 authors:
   - family-names: Hadi
     given-names: Firman
-    orcid: ""
     email: firmanhadi21@gmail.com
   - family-names: Wahyuddin
     given-names: Yasser
@@ -13,9 +12,13 @@ authors:
     given-names: L. M.
   - family-names: Indrajit
     given-names: Agung
-version: 0.1.0
-date-released: "2026-02-16"
+version: 0.5.0
+date-released: "2026-12-03"
 license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.19211072
+    description: "Processed traffic dataset (Zenodo, version used in the TRIP article)"
 repository-code: "https://github.com/firmanhadi21/traffic-analyses"
 url: "https://github.com/firmanhadi21/traffic-analyses"
 keywords:
@@ -33,10 +36,10 @@ abstract: >-
   aggregation, OSMnx network analysis, PySAL geostatistics, and
   graph-based capacity drop detection. Demonstrated across three
   Indonesian metropolitan cities (Jakarta, Bandung, Semarang) with
-  264 million traffic observations over 11 months.
+  316 million traffic observations collected at 15-minute intervals over 12 months.
 preferred-citation:
   type: article
-  title: "An Open-Source Pipeline for Spatiotemporal Traffic Congestion Analysis: Integrating HERE API, OSMnx, and PySAL Across Indonesian Metropolitan Cities"
+  title: "Demand Synchronization Dominates Urban Traffic Congestion: Evidence from 316 Million Observations across Three Indonesian Cities"
   authors:
     - family-names: Hadi
       given-names: Firman
@@ -46,5 +49,5 @@ preferred-citation:
       given-names: L. M.
     - family-names: Indrajit
       given-names: Agung
-  journal: "Computers, Environment and Urban Systems"
-  year: 2026
+  journal: "Transportation Research Interdisciplinary Perspectives"
+  status: in-press
