@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository has moved to [github.com/firmanhadi/traffic-analyses](https://github.com/firmanhadi/traffic-analyses).**
+> This copy is archived (read-only) and no longer updated. Issues, releases and documentation
+> ([firmanhadi.github.io/traffic-analyses](https://firmanhadi.github.io/traffic-analyses/)) live at the new location.
+> To reproduce the TRIP article, use tag [`v0.5.1`](https://github.com/firmanhadi/traffic-analyses/tree/v0.5.1) there.
+
 # Traffic Congestion Pipeline
 
 [![PyPI](https://img.shields.io/pypi/v/traffic-congestion-pipeline.svg)](https://pypi.org/project/traffic-congestion-pipeline/)
